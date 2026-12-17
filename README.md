@@ -1,3 +1,7 @@
+<img width="1920" height="869" alt="Welcome-back-—-Frostfall-12-18-2026_12_36_AM" src="https://github.com/user-attachments/assets/d8efaa20-36ba-42ee-b727-f508e7872a87" />
+
+
+
 # Frostfall — Task Manager
 
 A complete Next.js 15 + MySQL task manager with a premium winter-meets-autumn visual theme.
